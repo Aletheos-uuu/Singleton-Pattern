@@ -7,3 +7,4 @@ Each help desk station has an option to reset the queuing number based on an inp
 
 
 This approach aims to maintain an organized queuing process for individuals visiting the office and provides the flexibility to handle queue adjustments as needed.
+<img width="1117" height="473" alt="UML Class Diagram - Singleton Pattern" src="https://github.com/user-attachments/assets/4f7e93e9-4e7a-4dc9-b591-17adaf3f1acc" />
